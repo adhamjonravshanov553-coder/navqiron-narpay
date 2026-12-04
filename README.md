@@ -1,3 +1,26 @@
+## Loyiha haqida
+"Navqiron Narpay" elektron gazeta sayti: maqolalar, admin panel va
+Telegram/Facebook ga avtomatik joylash imkoniyati bor.
+
+Loyihani AI (Claude) yordamida ishlab chiqdim: talablarni o'zim belgiladim,
+natijani sinab ko'rdim va to'liq ishga tushirdim.
+
+## Texnologiyalar
+- Backend: C# (.NET 8), SQLite
+- Frontend: HTML, CSS, JavaScript
+- Server: Ubuntu 22.04 (VPS), Nginx, systemd
+- HTTPS: Let's Encrypt (certbot)
+
+## Men bajargan ishlar
+- Loyiha g'oyasi, funksiyalar ro'yxati va talablarni belgilash
+- Saytni sinash va kamchiliklarini aniqlash
+- Shaxsiy VPS ni noldan sozlash (SSH, xavfsizlik tekshiruvi)
+- Saytni serverga joylash (SFTP, Nginx, systemd xizmati)
+- Domen sotib olish va DNS (A yozuvlar) ni ulash
+- HTTPS o'rnatish, kunlik zaxira nusxa (backup) sozlash
+- Serverda chiqqan xatolarni hal qilish (apt, nginx, DNS)
+
+Sayt: https://navqironnarpay.uz
 # NAVQIRON NARPAY — tuman gazetasi (Frontend + C# Backend)
 
 ```
