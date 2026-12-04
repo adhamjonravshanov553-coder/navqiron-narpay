@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NAVQIRON NARPAY — tuman gazetasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+<meta name="description" content="NAVQIRON NARPAY — tuman jamoatçilik gazetasi: yangiliklar va elektron gazeta arxivi.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="ticker" id="tick" style="display:none">
+  <span class="tk-label"><i></i>SŌNGGI XABARLAR</span>
+  <div class="tk-wrap"><div class="tk-track" id="ticker"></div></div>
+</div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="./">
+      <img class="logo" src="img/logo.png" alt="Navqiron Narpay logosi" width="56" height="56">
+      <span class="bt"><b>NAVQIRON NARPAY</b><small>Haqiqat — tumanimiz ovozi</small></span>
+    </a>
+    <div class="today" id="date"></div>
+    <div class="tools">
+      <label class="sb"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Maqola qidiriş…"></label>
+      <a class="btn ghost sm" href="#about">Biz haqimizda</a>
+      <button class="ib" id="theme" title="Qoronḡi / yoruḡ rejim">◐</button>
+    </div>
+  </div>
+  <nav class="rub" id="rub"></nav>
+</header>
+
+<section class="live" id="live" hidden></section>
+
+<div class="layout">
+  <main id="page"></main>
+  <aside><div class="side" id="archive"></div></aside>
+</div>
+
+<section class="about" id="about"><div class="about-in">
+  <div class="ab-txt"><span class="pill">Biz haqimizda</span><h2 class="serif">NAVQIRON NARPAY</h2><p id="abText"></p></div>
+  <div class="ab-contact"><h3 class="serif">Aloqa</h3><div id="abList"></div><div class="socials" id="abSocial"></div></div>
+</div></section>
+
+<footer class="ft">© <span id="yr"></span> NAVQIRON NARPAY · Tuman jamoatçilik gazetasi</footer>
+<div id="toasts"></div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

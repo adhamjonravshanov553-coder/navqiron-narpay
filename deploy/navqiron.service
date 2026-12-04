@@ -1,0 +1,16 @@
+# /etc/systemd/system/navqiron.service
+[Unit]
+Description=Navqiron Narpay API
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/navqiron/api
+ExecStart=/usr/bin/dotnet /var/www/navqiron/api/NavqironNarpay.Api.dll
+EnvironmentFile=/etc/navqiron.env
+Environment=ASPNETCORE_ENVIRONMENT=Production
+User=navqiron
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

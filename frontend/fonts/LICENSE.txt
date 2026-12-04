@@ -1,0 +1,2 @@
+Liberation Serif — SIL Open Font License 1.1 (https://scripts.sil.org/OFL). PDF yaratishda ishlatiladi.
+jsPDF (js/vendor/jspdf.umd.min.js) — MIT License.
